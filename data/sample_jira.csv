@@ -1,0 +1,11 @@
+ticket_id,workstream,status,owner,due_date
+MIG-101,Splunk-to-Dynatrace,Done,Priya Nair,2026-08-20
+MIG-102,Splunk-to-Dynatrace,Done,Rahul Verma,2026-09-05
+MIG-103,Splunk-to-Dynatrace,Blocked,Ananya Das,2026-09-18
+CLD-201,Azure Migration,Done,Vikram Rao,2026-08-28
+CLD-202,Azure Migration,In Progress,Neha Gupta,2026-10-12
+CLD-203,Azure Migration,Escalated,Rohan Kulkarni,2026-10-05
+MON-301,Dashboard Transition,In Progress,Sneha Iyer,2026-10-22
+MON-302,Dashboard Transition,To Do,Arjun Mehta,2026-10-31
+SOW-401,Contract & Billing,Done,Kavita Joshi,2026-08-15
+SOW-402,Contract & Billing,Blocked,Deepak Sharma,2026-10-28
